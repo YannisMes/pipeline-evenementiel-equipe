@@ -1,14 +1,14 @@
 # 👥 Équipe
 
-**Nom de l'équipe** : <nom de l'équipe>
+**Nom de l'équipe** : docker-rs2-mestour
 
-**Dépôt** : https://github.com/<owner>/<repo>
+**Dépôt** : https://github.com/YannisMes/pipeline-evenementiel-equipe
 
 | Login GitHub | Rôle(s) | Prénom Nom |
 |---|---|---|
 | @LOGIN_API | API | <nom prénom> |
 | @LOGIN_WORKER | Worker | <nom prénom> |
-| @LOGIN_INFRA | Plateforme | <nom prénom> |
+| @YannisMes | Plateforme | Yannis MESTOUR |
 | @LOGIN_OPS | CI & Ops | <nom prénom> |
 
 <!--
